@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d0b">
+  <title>SULTHAN AUTO BOT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>SULTHAN<span> AUTO BOT</span></h1>
+    <p>MULTI-ASSET SCALPING ENGINE</p>
+  </header>
+
+  <main>
+    <section class="status">
+      <span id="status">● STOPPED</span>
+      <span>M5 TIMEFRAME</span>
+    </section>
+
+    <section class="panel">
+      <h2>TRADING CONTROL</h2>
+      <label for="pair">Pilih aset</label>
+      <select id="pair">
+        <option>XAUUSD</option>
+        <option>EURUSD</option>
+        <option>GBPUSD</option>
+        <option>USDJPY</option>
+        <option>AUDUSD</option>
+        <option>BTCUSD</option>
+        <option>ETHUSD</option>
+        <option>NAS100</option>
+        <option>US30</option>
+        <option>USOIL</option>
+      </select>
+
+      <div class="targets">
+        <div>TAKE PROFIT <b>+30 pip*</b></div>
+        <div>STOP LOSS <b>-20 pip*</b></div>
+      </div>
+
+      <div class="buttons">
+        <button id="start">START</button>
+        <button id="stop">STOP</button>
+      </div>
+      <p class="note">Mode simulasi • Belum terhubung ke broker</p>
+    </section>
+
+    <section class="panel">
+      <h2>MARKET SIGNAL</h2>
+      <div id="signal">MENUNGGU DATA</div>
+      <p id="selected">Aset: XAUUSD</p>
+    </section>
+
+    <section class="panel">
+      <h2>ACTIVITY LOG</h2>
+      <div id="logs">Belum ada aktivitas.</div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080d0b;
+  color: #eafff1;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+header {
+  margin: 15px 0 25px;
+}
+
+header h1 {
+  font-size: 24px;
+  color: #ffffff;
+}
+
+header h1 span {
+  color: #00ff77;
+}
+
+header p {
+  color: #789889;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-top: 7px;
+}
+
+.status {
+  display: flex;
+  justify-content: space-between;
+  background: #101b15;
+  border: 1px solid #17452c;
+  padding: 15px;
+  border-radius: 12px;
+  color: #00ff77;
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.panel {
+  background: #101713;
+  border: 1px solid #1d3829;
+  padding: 18px;
+  border-radius: 15px;
+  margin-bottom: 18px;
+}
+
+.panel h2 {
+  color: #00ff77;
+  font-size: 14px;
+  margin-bottom: 18px;
+  letter-spacing: 1px;
+}
+
+label {
+  display: block;
+  margin-bottom: 9px;
+  color: #a8c9b4;
+  font-size: 13px;
+}
+
+select {
+  width: 100%;
+  background: #080d0b;
+  color: #00ff77;
+  border: 1px solid #245a39;
+  padding: 14px;
+  border-radius: 9px;
+  font-size: 15px;
+}
+
+.targets {
+  margin-top: 20px;
+}
+
+.targets div {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #20342a;
+  font-size: 12px;
+}
+
+.targets b {
+  color: #00ff77;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+button {
+  flex: 1;
+  padding: 15px;
+  border: none;
+  border-radius: 9px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+#start {
+  background: #00ff77;
+  color: #04140a;
+}
+
+#stop {
+  background: #40151c;
+  color: #ff5366;
+  border: 1px solid #a52b3e;
+}
+
+.note {
+  color: #789889;
+  font-size: 11px;
+  margin-top: 15px;
+  text-align: center;
+}
+
+#signal {
+  background: #080d0b;
+  border: 1px solid #245a39;
+  padding: 22px;
+  text-align: center;
+  border-radius: 10px;
+  color: #00ff77;
+  font-weight: bold;
+}
+
+#selected, #logs {
+  color: #a8c9b4;
+  font-size: 13px;
+  margin-top: 13px;
+}
+
